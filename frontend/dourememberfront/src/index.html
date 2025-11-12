@@ -9,8 +9,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+  <!-- Skip link styles for keyboard users -->
+  <style>
+    .skip-link { position: absolute; left: 8px; top: 8px; background: #ffffff; color: #4F7380; padding: 8px 12px; border-radius: 6px; z-index: 9999; transform: translateY(-140%); transition: transform .18s ease-in-out; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+    .skip-link:focus { transform: translateY(0); outline: none; box-shadow: 0 0 0 3px rgba(79,115,128,0.18); }
+  </style>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
   <app-root></app-root>
 </body>
 </html>

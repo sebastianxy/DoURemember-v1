@@ -33,7 +33,7 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         <!-- Name Field -->
         <div>
-          <label class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
+          <label for="name" class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
             Name
           </label>
           <div class="relative">
@@ -44,6 +44,7 @@
             </div>
             <!-- Added ngModel, #name="ngModel", and required validation -->
             <input
+              id="name"
               name="name"
               type="text"
               placeholder="Enter your first name"
@@ -61,7 +62,7 @@
 
         <!-- Lastname Field -->
         <div>
-          <label class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
+          <label for="lastname" class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
             Last Name
           </label>
           <div class="relative">
@@ -72,6 +73,7 @@
             </div>
             <!-- Added ngModel, #lastname="ngModel", and required validation -->
             <input
+              id="lastname"
               name="lastname"
               type="text"
               placeholder="Enter your last name"
@@ -90,7 +92,7 @@
 
       <!-- Added Email field -->
       <div>
-        <label class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
+        <label for="email" class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
           Email
         </label>
         <div class="relative">
@@ -101,6 +103,7 @@
           </div>
           <!-- Added ngModel, #email="ngModel", required and email validation -->
           <input
+            id="email"
             name="email"
             type="email"
             placeholder="Enter your email address"
@@ -122,7 +125,7 @@
 
       <!-- Username Field -->
       <div>
-        <label class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
+        <label for="username" class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
           Username
         </label>
         <div class="relative">
@@ -133,6 +136,7 @@
           </div>
           <!-- Added ngModel, #username="ngModel", and required validation -->
           <input
+            id="username"
             name="username"
             type="text"
             placeholder="Choose a username"
@@ -150,7 +154,7 @@
 
       <!-- Password Field -->
       <div>
-        <label class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
+        <label for="password" class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
           Password
         </label>
         <div class="relative">
@@ -161,6 +165,7 @@
           </div>
           <!-- Added ngModel, #password="ngModel", required and minlength validation -->
           <input
+            id="password"
             name="password"
             type="password"
             placeholder="Create a secure password"
@@ -182,7 +187,7 @@
 
       <!-- Added Profile Picture field -->
       <div>
-        <label class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
+        <label for="profilepicture" class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
           Profile Picture URL
         </label>
         <div class="relative">
@@ -193,6 +198,7 @@
           </div>
           <!-- Added ngModel -->
           <input
+            id="profilepicture"
             name="profilepicture"
             type="text"
             placeholder="Enter profile picture URL (optional)"
@@ -205,7 +211,7 @@
 
       <!-- Fixed duplicate name attribute - changed to doctorId -->
       <div>
-        <label class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
+        <label for="doctorId" class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
           Your doctor ID
         </label>
         <div class="relative">
@@ -216,6 +222,7 @@
           </div>
           <!-- Fixed name to doctorId and added ngModel -->
           <input
+            id="doctorId"
             name="doctorId"
             type="text"
             placeholder="Enter your doctor ID (You can find it in the E-mail he sent you!)"
@@ -230,7 +237,7 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         <!-- Condition Field -->
         <div>
-          <label class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
+          <label for="condition" class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
             Condition
           </label>
           <div class="relative">
@@ -241,6 +248,7 @@
             </div>
             <!-- Added ngModel -->
             <input
+              id="condition"
               name="condition"
               type="text"
               placeholder="Medical condition (optional)"
@@ -253,7 +261,7 @@
 
         <!-- Carer Field -->
         <div>
-          <label class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
+          <label for="carer" class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
             Carer
           </label>
           <div class="relative">
@@ -264,6 +272,7 @@
             </div>
             <!-- Added ngModel -->
             <input
+              id="carer"
               name="carer"
               type="text"
               placeholder="Carer name (optional)"
@@ -279,12 +288,13 @@
       <!-- Added ngModel and #terms="ngModel" for validation tracking -->
       <div class="flex items-start gap-3 pt-2">
         <input
+          id="terms"
           name="terms"
           type="checkbox"
           required
           class="w-5 h-5 mt-0.5 rounded border-[#9CA3AA] text-[#4F7380] focus:ring-[#4F7380] focus:ring-2 cursor-pointer"
         />
-        <label class="nunito-sans-1 text-sm font-medium text-[#9CA3AA] cursor-pointer">
+        <label for="terms" class="nunito-sans-1 text-sm font-medium text-[#9CA3AA] cursor-pointer">
           I agree to the <a href="#" class="text-[#4F7380] hover:underline font-semibold">Terms of Service</a> and <a href="#" class="text-[#4F7380] hover:underline font-semibold">Privacy Policy</a>
         </label>
       </div>

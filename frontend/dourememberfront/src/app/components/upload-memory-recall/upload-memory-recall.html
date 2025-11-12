@@ -197,7 +197,7 @@
         </h2>
 
         <div>
-          <label class="lexend-deca-1 block text-xs font-bold text-[#4F7380] mb-3 uppercase tracking-wider">
+          <label for="memory-uploader" class="lexend-deca-1 block text-xs font-bold text-[#4F7380] mb-3 uppercase tracking-wider">
             Upload your memory image
           </label>
 
@@ -230,8 +230,10 @@
 ></uc-upload-ctx-provider>
 
             <uc-file-uploader-regular
+              id="memory-uploader"
               ctx-name="my-uploader"
               class="uc-light uc-orange"
+              aria-label="Upload memory image"
             ></uc-file-uploader-regular>
 
           </div>
@@ -252,10 +254,11 @@
 
         <div class="space-y-6">
           <div>
-            <label class="lexend-deca-1 block text-xs font-bold text-[#4F7380] mb-3 uppercase tracking-wider">
+            <label for="groundTruth" class="lexend-deca-1 block text-xs font-bold text-[#4F7380] mb-3 uppercase tracking-wider">
               Ground Truth
             </label>
             <textarea
+              id="groundTruth"
               rows="4"
               placeholder="Enter the ground truth description..."
               [(ngModel)]="memoryRecall.groundtruthdescriptionsmall"
@@ -266,10 +269,11 @@
           </div>
 
           <div>
-            <label class="lexend-deca-1 block text-xs font-bold text-[#4F7380] mb-3 uppercase tracking-wider">
+            <label for="groundTruthFacts" class="lexend-deca-1 block text-xs font-bold text-[#4F7380] mb-3 uppercase tracking-wider">
               Ground Truth Facts
             </label>
             <textarea
+              id="groundTruthFacts"
               rows="4"
               placeholder="Enter ground truth facts..."
               [(ngModel)]="memoryRecall.groundtruthfacts"
@@ -279,10 +283,11 @@
           </div>
 
           <div>
-            <label class="lexend-deca-1 block text-xs font-bold text-[#4F7380] mb-3 uppercase tracking-wider">
+            <label for="keyentities" class="lexend-deca-1 block text-xs font-bold text-[#4F7380] mb-3 uppercase tracking-wider">
               Key Entities
             </label>
             <textarea
+              id="keyentities"
               rows="3"
               placeholder="Enter key entities..."
               [(ngModel)]="memoryRecall.keyentities"
@@ -305,10 +310,11 @@
         </h2>
 
         <div>
-          <label class="lexend-deca-1 block text-xs font-bold text-[#4F7380] mb-3 uppercase tracking-wider">
+          <label for="userAnswer" class="lexend-deca-1 block text-xs font-bold text-[#4F7380] mb-3 uppercase tracking-wider">
             User Answer
           </label>
           <textarea
+            id="userAnswer"
             rows="6"
             placeholder="Enter user's complete answer..."
             [(ngModel)]="memoryRecall.groundtruthdescriptioncomplete"

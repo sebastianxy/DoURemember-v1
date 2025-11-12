@@ -45,7 +45,7 @@
       <!-- Username Field -->
       <div>
         <!-- Changed label color to teal -->
-        <label class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
+        <label for="username-auth" class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
           Username
         </label>
         <div class="relative">
@@ -56,6 +56,7 @@
           </div>
           <!-- Updated border and text colors to use the 3-color palette -->
           <input
+            id="username-auth"
             name="username"
             type="text"
             placeholder="Enter your username"
@@ -68,7 +69,7 @@
       <!-- Password Field -->
       <div>
         <!-- Changed label color to teal -->
-        <label class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
+        <label for="password-auth" class="lexend-deca-1 block text-sm font-semibold text-[#4F7380] mb-2 uppercase tracking-wide">
           Password
         </label>
         <div class="relative">
@@ -79,6 +80,7 @@
           </div>
           <!-- Updated border and text colors to use the 3-color palette -->
           <input
+            id="password-auth"
             name="password"
             type="password"
             placeholder="Enter your password"
@@ -91,7 +93,7 @@
       <!-- Remember Me & Forgot Password -->
       <div class="flex items-center justify-between">
         <label class="flex items-center gap-2 cursor-pointer group">
-          <input type="checkbox" class="w-5 h-5 rounded border-[#9CA3AA] text-[#4F7380] focus:ring-[#4F7380] focus:ring-2 cursor-pointer" />
+          <input id="remember" type="checkbox" class="w-5 h-5 rounded border-[#9CA3AA] text-[#4F7380] focus:ring-[#4F7380] focus:ring-2 cursor-pointer" />
           <!-- Changed text colors to gray and teal -->
           <span class="nunito-sans-1 text-sm font-medium text-[#9CA3AA] group-hover:text-[#4F7380] transition-colors">Remember me</span>
         </label>
@@ -115,12 +117,11 @@
     </form>
 
     <!-- Sign Up Link -->
-    <div [routerLink]="['/signup']" class="mt-8 text-center">
+  <div class="mt-8 text-center">
       <!-- Updated text colors to gray and teal/orange -->
       <p class="nunito-sans-1 text-[#9CA3AA] text-base">
         Don't have an account?
-        <a
-         class="font-bold text-[#4F7380] hover:text-[#F5821F] transition-colors ml-1">
+        <a routerLink="/signup" class="font-bold text-[#4F7380] hover:text-[#F5821F] transition-colors ml-1">
           Sign up here
         </a>
       </p>
